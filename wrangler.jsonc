@@ -1,0 +1,8 @@
+{
+  "name": "froudakis-website",
+  "compatibility_date": "2026-01-01",
+  "assets": { "directory": "./public" },
+  "routes": [
+    { "pattern": "froudakis.com", "custom_domain": true }
+  ]
+}
