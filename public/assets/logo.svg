@@ -1,13 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="669" height="699" viewBox="0 0 669 699" fill="currentColor" role="img" aria-labelledby="logo-title logo-description">
+<svg xmlns="http://www.w3.org/2000/svg" width="370.236" height="720" viewBox="0 0 370.236 720" fill="currentColor" role="img" aria-labelledby="logo-title logo-description">
   <title id="logo-title">Evangelos Froudakis</title>
-  <desc id="logo-description">A capital F with a detached underscore that suggests an E.</desc>
-  <metadata>Canonical logo, 02C v3</metadata>
+  <desc id="logo-description">The upright Instrument Serif F with its top arm reflected onto the baseline. A rounded opening in the lower arm is centered on the rightmost tip of the original foot.</desc>
+  <metadata>Canonical logo, mirrored F with a rounded notch. Based on Instrument Serif Regular.</metadata>
   <style>
     :root { color: #3346a1; }
     @media (prefers-color-scheme: dark) {
       :root { color: #a6e7cb; }
     }
   </style>
-  <path d="M0 0H636V151H164V280H484V425H164V699H0Z"/>
-  <rect x="252" y="593" width="417" height="106"/>
+  <g id="mark">
+    <path id="f-body" d="M15 720Q0 720 0 709Q0 700 13 697L36 693Q57 689 63.5 682Q70 675 70 654L70 66Q70 45 63.5 38Q57 31 36 27L13 23Q0 20 0 11Q0 0 15 0L337 0Q360 0 362 23L370 189Q372 206 357 206Q345 206 343 193L338 160Q330 108 310 79Q290 50 265 37.5Q240 25 217 25Q173 25 157 39Q141 53 141 82L141 318Q141 332 155 332L190 332Q234 332 244 285L255 235Q258 222 270 222Q282 222 282 239L282 464Q282 481 270 481Q258 481 255 468L244 419Q237 384 224.5 373Q212 362 189 362L155 362Q141 362 141 376L141 638Q141 667 157 681Q170.51654561 692.82697741 204.01557619 694.66271235A12.67814056 12.67814056 0 0 1 216 707.32185944A12.67814056 12.67814056 0 0 1 203.32185944 720Z"/>
+    <path id="mirrored-foot" d="M260.81073529 684.51335694Q262.89830022 683.55084989 265 682.5Q290 670 310 641Q330 612 338 560L343 527Q345 514 357 514Q372 514 370 531L362 697Q360 720 337 720L268.59767783 720A18.59767783 18.59767783 0 0 1 250 701.40232217A18.59767783 18.59767783 0 0 1 260.81073529 684.51335694Z"/>
+  </g>
 </svg>
