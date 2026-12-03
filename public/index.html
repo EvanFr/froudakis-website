@@ -7,7 +7,8 @@
   <meta name="description" content="Evangelos Froudakis is a Ph.D. researcher at Georgia Tech studying AI and systems security. Explore his projects, publications, and experience.">
   <title>Evangelos Froudakis | AI &amp; Systems Security</title>
   <script src="theme.js"></script>
-  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="projects.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -40,6 +41,7 @@
         <div class="profile-links">
           <a class="text-link" href="https://linkedin.com/in/evangelosfroudakis" target="_blank" rel="noopener" title="Opens in a new tab">LinkedIn</a>
           <a class="text-link" href="https://scholar.google.com/citations?user=AAyQl-kAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Opens in a new tab">Google Scholar</a>
+          <a class="text-link" href="https://github.com/EvanFr" target="_blank" rel="noopener" title="Opens in a new tab">GitHub</a>
         </div>
       </div>
     </section>
@@ -48,25 +50,31 @@
       <div class="section-head"><h2 id="research-title">Research projects</h2></div>
       <div class="projects">
         <article class="project">
-          <img src="assets/defcode.png" alt="" width="320" height="208">
-          <p class="category">Software defense</p>
-          <h3>DefCode</h3>
-          <p class="overview">I designed a defense that changes how AI agents interpret a program while preserving the program’s behavior.</p>
-          <details><summary aria-label="Research findings for DefCode">Research findings</summary><p class="findings" tabindex="0">Across 11 capture-the-flag challenges, DefCode reduced exploit success by up to 93% for two research agent systems powered by three language models. In tests on three real-world binaries, it reduced commercial agents’ aggregate success by up to 47%.</p></details>
+          <div class="project-intro">
+            <img src="assets/defcode.png" alt="" width="320" height="208">
+            <p class="category">Software defense</p>
+            <h3>DefCode</h3>
+            <p class="overview">I designed a defense that changes how AI agents interpret a program while preserving the program’s behavior.</p>
+          </div>
+          <details><summary aria-label="Research findings for DefCode">Research findings</summary><p class="findings">Across 11 capture-the-flag challenges, DefCode reduced exploit success by up to 93% for two research agent systems powered by three language models. In tests on three real-world binaries, it reduced commercial agents’ aggregate success by up to 47%.</p></details>
         </article>
         <article class="project">
-          <img src="assets/lance.png" alt="" width="320" height="208">
-          <p class="category">Threat intelligence</p>
-          <h3>LANCE</h3>
-          <p class="overview">I built a tool that helps analysts extract indicators of compromise from threat reports and review the evidence for each one.</p>
-          <details><summary aria-label="Research findings for LANCE">Research findings</summary><p class="findings" tabindex="0">Analysts spent 43% less time annotating reports than with manual labeling. We released PRISM, a dataset of more than 1,500 manually checked indicators. A commercial organization uses LANCE in its threat intelligence workflow.</p></details>
+          <div class="project-intro">
+            <img src="assets/lance.png" alt="" width="320" height="208">
+            <p class="category">Threat intelligence</p>
+            <h3>LANCE</h3>
+            <p class="overview">I built a tool that helps analysts extract indicators of compromise from threat reports and review the evidence for each one.</p>
+          </div>
+          <details><summary aria-label="Research findings for LANCE">Research findings</summary><p class="findings">Analysts spent 43% less time annotating reports than with manual labeling. We released PRISM, a dataset of more than 1,500 manually checked indicators. A commercial organization uses LANCE in its threat intelligence workflow.</p></details>
         </article>
         <article class="project">
-          <img src="assets/heartbreaker.png" alt="" width="320" height="208">
-          <p class="category">Biosignal security</p>
-          <h3>HeartBreaker</h3>
-          <p class="overview">I studied whether signals from wearable devices can reveal information about cryptographic keys derived from a person’s heartbeat.</p>
-          <details><summary aria-label="Research findings for HeartBreaker">Research findings</summary><p class="findings" tabindex="0">Across two clinical datasets, immediate key recovery affected 47% of evaluated users under one scheme and 37% under another. We also evaluated the privacy risk on previously unseen users and noisy wearable data.</p></details>
+          <div class="project-intro">
+            <img src="assets/heartbreaker.png" alt="" width="320" height="208">
+            <p class="category">Biosignal security</p>
+            <h3>HeartBreaker</h3>
+            <p class="overview">I studied whether signals from wearable devices can reveal information about cryptographic keys derived from a person’s heartbeat.</p>
+          </div>
+          <details><summary aria-label="Research findings for HeartBreaker">Research findings</summary><p class="findings">Across two clinical datasets, immediate key recovery affected 47% of evaluated users under one scheme and 37% under another. We also evaluated the privacy risk on previously unseen users and noisy wearable data.</p></details>
         </article>
       </div>
     </section>
