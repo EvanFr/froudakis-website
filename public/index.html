@@ -1,42 +1,128 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hello, world! · froudakis.com</title>
-    <style>
-      :root {
-        color-scheme: light;
-        background: #faf9f6;
-        color: #20283c;
-        font-family: "DM Sans", system-ui, sans-serif;
-      }
-      body {
-        margin: 0;
-        min-height: 100svh;
-        display: grid;
-        place-items: center;
-        text-align: center;
-      }
-      main { padding: 1rem; }
-      h1 {
-        margin: 0;
-        font-size: clamp(2.75rem, 10vw, 8.5rem);
-        line-height: 1.05;
-        letter-spacing: -0.065em;
-      }
-      h1 span { color: #c44524; }
-      p {
-        margin: 1.25rem 0 0;
-        font: 1rem/1.5 ui-monospace, monospace;
-        color: #586075;
-      }
-    </style>
-  </head>
-  <body>
-    <main>
-      <h1>Hello, world<span>!</span></h1>
-      <p>froudakis.com</p>
-    </main>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafaf7">
+  <meta name="description" content="Evangelos Froudakis is a Ph.D. researcher at Georgia Tech studying AI and systems security. Explore his projects, publications, and experience.">
+  <title>Evangelos Froudakis | AI &amp; Systems Security</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="frame head-inner">
+      <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">ef</span>froudakis.com</a>
+      <nav aria-label="Sections">
+        <a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a>
+      </nav>
+      <button class="print" type="button" onclick="window.print()">Print CV</button>
+    </div>
+  </header>
+  <main id="main" class="frame">
+    <section class="hero" aria-labelledby="name">
+      <div class="intro">
+        <p class="eyebrow"><span class="square" aria-hidden="true"></span>AI &amp; systems security</p>
+        <h1 id="name">Evangelos <em>Froudakis</em></h1>
+        <p class="bio">I’m a Ph.D. researcher at Georgia Tech. I study how to defend computer systems against AI-powered attacks and protect AI agents from manipulation.</p>
+        <div class="hero-links">
+          <a class="primary" href="#research">Explore my research</a>
+          <a class="text-link" href="https://linkedin.com/in/evangelosfroudakis">LinkedIn</a>
+        </div>
+      </div>
+      <div class="artboard" aria-hidden="true">
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+        <img src="assets/knot.webp" width="1200" height="1040" alt="" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="section research" id="research" aria-labelledby="research-title">
+      <div class="section-head"><h2 id="research-title">Research projects</h2><span class="context">COEUS Center · Georgia Tech</span></div>
+      <div class="projects">
+        <article class="project">
+          <img src="assets/defcode.png" alt="" width="320" height="208">
+          <p class="category">Software defense</p>
+          <h3>DefCode</h3>
+          <p>I designed a defense that changes how AI agents interpret a program while preserving the program’s behavior.</p>
+          <details><summary>Research findings</summary><p>Across 11 capture-the-flag challenges, DefCode reduced exploit success by up to 93% for two research agent systems powered by three language models. In tests on three real-world binaries, it reduced commercial agents’ aggregate success by up to 47%.</p></details>
+        </article>
+        <article class="project">
+          <img src="assets/lance.png" alt="" width="320" height="208">
+          <p class="category">Threat intelligence</p>
+          <h3>LANCE</h3>
+          <p>I built a tool that helps analysts extract indicators of compromise from threat reports and review the evidence for each one.</p>
+          <details><summary>Research findings</summary><p>Analysts spent 43% less time annotating reports than with manual labeling. We released PRISM, a dataset of more than 1,500 manually checked indicators. A commercial organization uses LANCE in its threat intelligence workflow.</p></details>
+        </article>
+        <article class="project">
+          <img src="assets/heartbreaker.png" alt="" width="320" height="208">
+          <p class="category">Biosignal security</p>
+          <h3>HeartBreaker</h3>
+          <p>I studied whether signals from wearable devices can reveal information about cryptographic keys derived from a person’s heartbeat.</p>
+          <details><summary>Research findings</summary><p>Across two clinical datasets, immediate key recovery affected 47% of evaluated users under one scheme and 37% under another. We also evaluated the privacy risk on previously unseen users and noisy wearable data.</p></details>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="section split" aria-labelledby="pub-title">
+      <h2 id="pub-title">Publications</h2>
+      <ol class="papers">
+        <li><div class="pub-meta"><span>2026</span> NDSS submission · Under review</div>
+          <h3>DefCode: Defensive Code Injections Against Autonomous Binary Exploitation Systems</h3>
+          <p><strong>Evangelos Froudakis</strong>, Georgios Kokolakis, Robert Caleb Jones, Zion Leonahenahe Basque, Teodora Baluta, Roberto Perdisci, Angelos D. Keromytis.</p>
+        </li>
+        <li><div class="pub-meta"><span>2026</span> ESORICS</div>
+          <h3><a href="https://drive.google.com/file/d/1eVm4W_xyl1QaVvLM-C-P8Vr67D3jj9LF/view">HeartBreaker: Practical Attacks for Recovering Cryptographic Keys Derived from Biosignals</a></h3>
+          <p><strong>Evangelos Froudakis</strong>, Fabian Monrose.</p>
+        </li>
+        <li><div class="pub-meta"><span>2025</span> ACSAC</div>
+          <h3><a href="https://arxiv.org/pdf/2506.11325">Revealing the True Indicators: Understanding and Improving IoC Extraction From Threat Reports</a></h3>
+          <p><strong>Evangelos Froudakis</strong>, Athanasios Avgetidis, Sean Tyler Frankum, Roberto Perdisci, Manos Antonakakis, Angelos D. Keromytis.</p>
+        </li>
+        <li><div class="pub-meta"><span>2022</span> ARES</div>
+          <h3><a href="https://doi.org/10.1145/3538969.3544453">Analyzing coverages of cyber insurance policies using ontology</a></h3>
+          <p>Markos Charalambous, Aristeidis Farao, George Kalantzantonakis, Panagiotis Kanakakis, Nikos Salamanos, Evangelos Kotsifakos, <strong>Evangelos Froudakis</strong>.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="experience" class="section split" aria-labelledby="exp-title">
+      <h2 id="exp-title">Experience</h2>
+      <div class="entries">
+        <article><p class="date">Aug 2024 – present</p><h3>Graduate Research Assistant</h3><p class="affiliation">Georgia Institute of Technology · COEUS Center</p><p>I work on software defense, threat intelligence, and biosignal security with Dr. Angelos D. Keromytis.</p></article>
+        <article><p class="date">Jun – Aug 2023</p><h3>Cyber Security and Privacy Intern</h3><p class="affiliation">EY · Offensive Security Team · Athens, Greece</p><p>Assessed web and mobile applications through penetration testing, reverse engineering, and network traffic analysis. Developed a tool to test mobile applications for known vulnerabilities.</p></article>
+        <article><p class="date">Feb – Oct 2022</p><h3>Research Intern</h3><p class="affiliation">University of Piraeus · Systems Security Laboratory</p><p>Built a tool to assess cyber insurance coverage and a crawler for open-source intelligence research. Contributed to a trust protocol for Internet of Things devices. Supervised by Dr. Christos Xenakis.</p></article>
+        <article><p class="date">Jun – Aug 2021</p><h3>Research Intern</h3><p class="affiliation">Foundation for Research and Technology – Hellas · Computational Vision and Robotics Laboratory</p><p>Trained a generative model for person-to-person sign language generation, with attention to hand pose, facial expression, and movement between frames. Supervised by Dr. Antonios Argyros.</p></article>
+      </div>
+    </section>
+
+    <section id="education" class="section split" aria-labelledby="edu-title">
+      <h2 id="edu-title">Education</h2>
+      <div class="entries">
+        <article><p class="date">Aug 2024 – present · Expected May 2029</p><h3>Ph.D. in Electrical and Computer Engineering</h3><p class="affiliation">Georgia Institute of Technology · Atlanta, Georgia</p><p>Advisor: Dr. Angelos D. Keromytis. GPA: 3.66/4.0.</p><p>Selected coursework includes Machine Learning Security, Conversational AI, and Advanced Programming Techniques.</p></article>
+        <article><p class="date">Oct 2019 – Jun 2024</p><h3>Bachelor and M.Eng. in Electrical and Computer Engineering</h3><p class="affiliation">National Technical University of Athens</p><p>Advisor: Dr. Athanasios Voulodimos. GPA: 3.5/4.0.</p><p>My <a href="https://dspace.lib.ntua.gr/xmlui/bitstream/handle/123456789/60514/main.pdf?sequence=3">thesis</a> explored how data augmentation can help vision transformers generalize to new domains.</p></article>
+      </div>
+    </section>
+
+    <section class="section split" aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical skills</h2>
+      <dl class="skills">
+        <div><dt>Programming</dt><dd>Python, C++, C, Go, JavaScript, SQL, HTML, CSS</dd></div>
+        <div><dt>Machine learning</dt><dd>PyTorch, TensorFlow, Hugging Face, language model development and deployment, diffusion models, GANs, and neural network prototyping</dd></div>
+        <div><dt>Systems &amp; security</dt><dd>Docker, Git, Wireshark, Burp Suite, APKTool, Frida</dd></div>
+        <div><dt>Certifications</dt><dd>Microsoft Azure AI (AI-900) and Kaspersky Reverse Engineering 101</dd></div>
+      </dl>
+    </section>
+
+    <section class="section split" aria-labelledby="honors-title">
+      <h2 id="honors-title">Awards &amp; service</h2>
+      <ul class="honors">
+        <li><span>2025</span><div><h3>Gerondelis Foundation Graduate Student Grant</h3><p>$5,000 scholarship for academic performance.</p></div></li>
+        <li><span>2022–23</span><div><h3>Chairperson, IEEE NTUA Student Branch</h3><p>Led more than 300 volunteers across IEEE societies and organized technical events attended by hundreds of participants.</p></div></li>
+        <li><span>2022</span><div><h3>HTB University Capture the Flag</h3><p>Placed among the top 50 teams worldwide.</p></div></li>
+        <li><span>2021</span><div><h3>IEEEXtreme Global Competition</h3><p>Placed in the top 10% of teams worldwide.</p></div></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="frame"><span>Evangelos Froudakis · Atlanta, Georgia</span><div><a href="https://linkedin.com/in/evangelosfroudakis">LinkedIn</a><a href="#top">Back to top</a></div></footer>
+</body>
 </html>
