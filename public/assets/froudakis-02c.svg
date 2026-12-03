@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="669" height="699" viewBox="0 0 669 699" fill="currentColor" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">Evangelos Froudakis</title>
+  <desc id="logo-description">A capital F with a detached underscore that suggests an E.</desc>
+  <style>
+    :root { color: #3346a1; }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #a6e7cb; }
+    }
+  </style>
+  <path d="M0 0H636V151H164V280H484V425H164V699H0Z"/>
+  <rect x="240" y="593" width="429" height="106"/>
+</svg>
