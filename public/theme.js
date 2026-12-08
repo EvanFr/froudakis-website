@@ -5,7 +5,7 @@
   function setTheme(theme) {
     root.dataset.theme = theme;
     document.querySelector('meta[name="theme-color"]').content =
-      theme === "light" ? "#fafaf7" : "#101413";
+      theme === "light" ? "#f6f9fc" : "#101820";
   }
 
   let initial = "dark";
